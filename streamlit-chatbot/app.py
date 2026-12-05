@@ -24,7 +24,7 @@ if prompt := st.chat_input("What's on your mind?"):
 # Get assistant response
     with st.chat_message("assistant"):
         response = client.chat.completions.create(
-            model="gpt-3.5-turbo",
+            model="gpt-5-mini",
             messages=[{"role": m["role"], "content": m["content"]} for m in st.session_state.messages]
         )
         assistant_response = response.choices[0].message.content
